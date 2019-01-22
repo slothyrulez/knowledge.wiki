@@ -1,4 +1,3 @@
-If anything happens to the database and you can't seem to fix it, it might be best to completely delete the Docker volumes holding the database and recreating them.
 Deleting all the containers
 
 Before deleting the volumes, you need to delete all the existing containers using the following command (make sure the application is not running)
