@@ -1,7 +1,7 @@
 If you need to access the PostgreSQL database command line terminal, you need to go inside the postgres Docker container. There, you can run SQL command and edit the database.
 Run the application
 
-To enter the postgres container, the application must be running
+Enter to the Postgres container, the application must be running
 
 docker-compose up --build
 
